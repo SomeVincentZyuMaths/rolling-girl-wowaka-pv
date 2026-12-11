@@ -21,6 +21,7 @@
 *.png
 !/docs/images/bilibili-v7.8.png
 *.jpg
+!/docs/images/covers/*.jpg
 *.jpeg
 *.ttf
 *.otf

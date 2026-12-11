@@ -16,6 +16,16 @@
 
 **这支 PV 是怎么做的？** Python 编排时间轴，NumPy 处理音频数据；MIDI 扒谱驱动七行总谱和琴键，ModernGL 与 GLSL 把回廊、音条和节拍器逐帧画出来。Pillow 排版歌词与片头片尾，FFmpeg 将画面和原音合成 1080p60 成片。Node.js 脚本负责获取音源与歌词。点击徽章可查看对应源码。
 
+## 封面候选
+
+点击缩略图可下载对应原图；[封面合集](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/tag/v7.8-covers) 另附两张对照图。
+
+| 01 · 纸白阶梯 | 02 · 墨黑回环 | 03 · MIDI 总谱 |
+| :---: | :---: | :---: |
+| [![01 · 纸白阶梯](docs/images/covers/01-paper-stairs.jpg)](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/download/v7.8-covers/01-paper-stairs.jpg) | [![02 · 墨黑回环](docs/images/covers/02-carbon-repeat.jpg)](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/download/v7.8-covers/02-carbon-repeat.jpg) | [![03 · MIDI 总谱](docs/images/covers/03-midi-score.jpg)](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/download/v7.8-covers/03-midi-score.jpg) |
+| 04 · 坠落少女 | 05 · 再来一次 | 04 · 坠落少女（4:3） |
+| [![04 · 坠落少女](docs/images/covers/04-jacket-freefall.jpg)](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/download/v7.8-covers/04-jacket-freefall.jpg) | [![05 · 再来一次](docs/images/covers/05-jacket-once-more.jpg)](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/download/v7.8-covers/05-jacket-once-more.jpg) | [![04 · 坠落少女（4:3）](docs/images/covers/04-jacket-freefall-4x3.jpg)](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/download/v7.8-covers/04-jacket-freefall-4x3.jpg) |
+
 ## B 站投稿简介（可直接复制）
 
 ```text
