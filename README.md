@@ -1,5 +1,24 @@
 # ローリンガール / 翻滚少女
 
+## B 站投稿简介（可直接复制）
+
+```text
+初音唱到「夢」，中文就亮起“梦”；唱到「見て」，高亮又跳回前面的“做着”。这支《翻滚少女》粉丝歌词 PV 做了纸白、墨黑两版：跟着四语字幕听初音，也可以盯住七行 MIDI 总谱，看副歌里哪些声部在同一拍撞到一起。
+
+原曲：《ローリンガール》（Rolling Girl／翻滚少女）
+原曲艺人：wowaka feat. 初音ミク
+演唱／歌姬：初音ミク（初音未来）
+P 主／作词／作曲／编曲：wowaka
+
+MIDI 扒谱：Akira Sora & Szistirra - Music Channel
+扒谱文件：rollinggirl.mid，来自作者发布的《Rolling Girl ローリンガール MIDI Version》视频简介：
+https://www.youtube.com/watch?v=or-zAyh4eUg
+
+GitHub 仓库：https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv
+
+本片为非官方粉丝二创，原曲及第三方素材权益归各自权利人。欢迎基于本片原创画面继续二创，请保留署名；如有侵权，请私信联系删除。
+```
+
 wowaka feat. 初音ミク · 非官方粉丝二创歌词 PV。V7.8 用纸白和墨黑两种固定底色呈现同一首歌：实唱音高、逐词歌词、七个 MIDI 声部、四拍节拍器和随音条按下的 3D 小琴。
 
 **[V7.8 Release：两支 1080p60 完整成片、三张投稿封面和渲染依赖包](https://github.com/SomeVincentZyuMaths/rolling-girl-wowaka-pv/releases/tag/v7.8)**。主仓库保存生成与下载脚本、着色器、对词时间、可编辑图形和文档。原始录音、LRC、参考视频、专辑封面与 MIDI 不随 Git 分发。[本地历代版本与设计说明](HISTORY.md)中的 output 链接是原工作目录的路径。
