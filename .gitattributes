@@ -1,0 +1,24 @@
+* text=auto
+*.tsv text eol=lf
+*.js text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf
+*.lrc text eol=lf
+*.mp3 binary
+*.mp4 binary
+*.ttf binary
+*.jpg binary
+*.png binary
+*.py text eol=lf
+*.json text eol=lf
+*.svg text eol=lf
+*.sksl text eol=lf
+*.vert text eol=lf
+*.frag text eol=lf
+*.glb binary
+*.mid binary
+*.npz binary
+*.ps1 text eol=crlf
+*.txt text eol=lf

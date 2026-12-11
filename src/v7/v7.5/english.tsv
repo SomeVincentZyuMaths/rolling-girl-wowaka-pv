@@ -1,0 +1,37 @@
+# Row, inclusive source group range, then English words in reading order.
+# @g means a Japanese sung group; @g:i-j is a half-open range of its sung glyphs;
+# | joins separate sounds; .. spans consecutive groups. Articles can share a noun's onset.
+0 0-5 The@0:0-1 lonely@0:0-4 girl@0:4-7 keeps@1..2 dreaming@4..5 of@4 what@4 she@1 can't@3:2-4 reach.@3:0-2
+1 0-4 Inside@2 her@1 restless@0 head,@1 it@2 churns@3 and@4:0-1 churns.@4:1-5
+2 0-3 "No@1 problem,"@0 she@3:0-1 whispers.@2..3
+2 4-5 Have@5:0-1 the@4:0-1 words@4 slipped@5:0-2 away?@5:2-4
+3 0-3 Another@0 failure.@1 Another@2 failure.@3
+4 0-4 When@2:2-4 the@1:0-1 hunt@1 for@1:2-3 mistakes@0 ends,@2:0-2 she@4:2-3 spins@4:0-2 again.@3
+5 0-3 One@1:0-1 more@0 time.@1:1-2 One@3:0-1 more@2 time.@3:1-2
+6 0-3 "I'll@0 keep@2:2-5 rolling@2:0-2 today,@1:0-2 too,"@1:2-3
+7 0-3 the@0:0-1 girl@0 says,@1 the@2:0-1 girl@2 says,@3
+8 0-3 as@3 she@2:0-1 plays@2 meaning@1 into@0:2-3 words.@0:0-2
+9 0-2 "Ready@1 yet?"@0|2
+10 0-4 "Not@0 yet.@1 I@4:0-1 still@2 can't@4:2-4 see@4:0-2 what's@3:1-2 ahead.@3:0-1
+10 5-8 So@5 I@7:0-1 hold@7 my@6:1-2 breath@6:0-1 now."@8
+11 0-1 What's@1:0-1 left@1:1-5 of@0:7-8 the@0:0-1 rolling@0:0-4 girl:@0:4-7
+11 2-4 the@4 colors@4 beyond@3 her@2:3-4 reach.@2:0-3
+12 0-4 Voice@1 upon@0 voice,@2 they@2:1-2 mingle,@3 then@4:0-1 mingle@4:1-4 again.@4:4-6
+13 0-3 "No@1 problem,"@0 she@3:0-1 whispered.@2..3
+13 4-5 The@4:0-1 words@4 slipped@5:0-2 away.@5:2-4
+14 0-3 Whatever@0 happens,@1 it's@2:0-1 fine,@2:1-3 she@3:0-2 says.@3:2-4
+15 0-5 "Go@2:3-5 on,@2:5-6 make@2:0-3 mistakes@0 too,"@1 the@5:0-1 slope@5 beckons.@3..4
+16 = 5
+17 0-3 "Please,@1 set@2:2-4 me@0 rolling,"@2:0-2
+18 = 7
+19 0-3 as@3 she@2:0-1 layers@2 meaning@1 into@0:2-3 silence.@0:0-2
+20 = 9
+21 0-6 "A@0 little@1:0-1 longer.@1:1-2 Soon@2..3 I@6:0-1 might@6 see@5 something.@4
+21 7-9 I@8:0-1 hold@8 my@7:1-2 breath@7:0-1 now."@9
+22 = 5
+23 = 6
+24 = 7
+25 0-3 as@3 she@2:0-1 plays@2 a@1:0-1 smile@1 into@0:2-3 words.@0:0-2
+26 0-4 "Ready@1 yet?"@0|2 "You@4:0-1 can@4:0-1 stop@4:1-3 now.@3
+26 5-8 You@6:0-1 must@7:3-5 be@7:2-3 tired@7:0-2 by@5:0-2 now@5:2-4 too,@6:1-2 right?"@8
+27 0-2 I@1:0-1 stop@1 breathing@0 now.@2

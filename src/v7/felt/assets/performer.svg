@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 0 402 645">
+<title>Study at the grand — original cut-paper pianist, right-facing profile</title>
+<!-- Each closed drawing has its own depth (metres along the keyboard).
+     Coordinates describe the player at rest; wrist and hair motion live in the scene. -->
+<g stroke="none">
+<path id="far-trouser" data-x="-.084" data-d=".046" data-m="13" fill="#343434" d="M145 358 C171 347 190 352 221 376 L279 397 Q297 402 299 418 L293 555 L303 587 L281 598 Q266 580 263 562 L248 448 Q216 441 162 421 Q134 408 145 358Z"/>
+<path id="far-shoe" data-x="-.080" data-d=".035" data-m="17" fill="#181818" d="M279 580 L302 579 L312 597 Q326 606 340 606 Q350 609 352 618 L348 624 L277 625 Q271 621 273 611Z"/>
+<path id="near-trouser" data-x=".069" data-d=".112" data-m="11" fill="#202020" d="M138 352 Q167 337 186 352 L213 376 Q244 384 282 379 Q304 376 315 391 Q324 403 316 426 L295 500 L287 573 L295 589 L274 597 L262 583 L263 501 L271 424 Q222 433 171 423 Q134 420 124 399 Q115 371 138 352Z"/>
+<path id="crease" data-x=".071" data-d=".001" data-m="12" fill="#474747" d="M171 406 Q234 420 281 401 Q296 395 306 398 Q292 409 284 426 L275 490 L275 427 Q255 424 238 426 Q205 425 171 415Z"/>
+<path id="near-shoe" data-x=".081" data-d=".051" data-m="11" fill="#202020" d="M267 574 L289 572 Q293 591 303 598 Q316 608 342 610 Q355 611 358 620 L352 627 L270 630 Q258 627 259 620Z"/>
+<path id="shoe-sole" data-x=".085" data-d=".003" data-m="16" fill="#888888" d="M258 621 Q287 626 353 617 L357 622 Q349 630 316 629 L267 632 L258 629Z"/>
+<path id="far-sleeve" data-x="-.166" data-d=".054" data-r="204" data-m="12" fill="#484848" d="M190 185 Q210 181 220 200 Q240 228 259 247 L300 262 L358 272 L354 291 Q316 289 277 279 Q240 277 222 255 L192 228Z"/>
+<path id="far-hand" data-x="-.159" data-d=".031" data-r="204" data-m="16" fill="#999999" d="M346 272 Q365 273 377 265 Q390 263 404 272 L429 277 Q437 278 439 284 L423 283 L404 279 L393 279 L412 285 L418 291 L414 293 L399 285 L380 281 L355 289 L343 287Z"/>
+<path id="shirt-body" data-x=".060" data-d=".132" data-m="12" fill="#414141" d="M184 167 Q193 163 203 175 Q232 196 229 223 Q228 250 216 280 Q202 314 207 345 L215 367 Q188 378 132 370 L119 362 Q128 345 123 326 Q117 294 131 258 Q142 212 171 178Z"/>
+<path id="jacket-back" data-x=".066" data-d=".005" data-m="11" fill="#212121" d="M180 178 Q156 210 149 247 Q144 290 148 306 L137 344 Q160 357 192 357 L206 350 L213 369 Q160 384 123 368 L118 360 Q129 335 123 318 Q120 270 143 222 Q156 187 180 178Z"/>
+<path id="hem-light" data-x=".072" data-d=".001" data-m="16" fill="#838383" d="M125 362 Q166 374 207 361 L208 365 Q158 380 124 366Z"/>
+<path id="neck" data-x=".083" data-d=".112" data-r="200" data-m="15" fill="#e1e1e1" d="M196 126 Q213 128 244 141 L236 165 Q227 178 233 192 Q225 202 209 194 L187 176 Q204 166 204 154Z"/>
+<path id="neck-shadow" data-x=".086" data-d=".003" data-r="200" data-m="16" fill="#999999" d="M195 130 L243 141 L235 165 Q226 176 230 182 Q211 174 202 156Z"/>
+<path id="white-collar" data-x=".090" data-d=".006" data-m="14" fill="#cfcfcf" d="M189 163 Q201 170 211 183 L222 189 L216 211 L187 190 L172 187Z"/>
+<path id="collar-edge" data-x=".094" data-d=".002" data-m="11" fill="#242424" d="M176 187 Q198 194 216 211 L219 198 L224 198 L218 218 Q198 199 173 193Z"/>
+<path id="near-arm" data-x=".124" data-d=".078" data-r="203" data-m="12" fill="#484848" d="M180 190 Q199 181 215 197 Q228 215 237 245 L263 274 Q280 277 304 276 L349 270 L358 291 Q310 305 271 305 Q249 305 231 287 L195 256 Q177 236 173 216 Q171 202 180 190Z"/>
+<path id="sleeve-shade" data-x=".127" data-d=".002" data-r="203" data-m="13" fill="#363636" d="M184 224 Q201 248 219 262 L254 290 Q273 302 310 290 L347 281 L353 293 Q299 311 263 302 Q239 299 221 279 L189 247Z"/>
+<path id="sleeve-seam" data-x=".129" data-d=".001" data-r="203" data-m="16" fill="#898989" d="M218 263 Q235 278 251 284 L240 283 Q224 273 218 263Z"/>
+<path id="white-cuff" data-x=".138" data-d=".035" data-r="203" data-m="14" fill="#cfcfcf" d="M341 270 L357 266 L367 287 L350 293Z"/>
+<path id="hand-palm" data-x=".142" data-d=".029" data-r="203" data-m="15" fill="#dedede" d="M354 271 Q367 270 379 263 Q390 259 399 262 L430 269 Q440 271 444 279 L444 284 L439 285 L434 277 L412 273 L426 279 L434 289 L431 293 L426 290 L419 282 L402 278 L415 288 L419 294 L414 296 L407 289 L391 281 L383 282 L389 291 L389 294 L384 295 L376 288 L367 283 L361 286Z"/>
+<path id="hand-detail" data-x=".146" data-d=".001" data-r="203" data-m="16" fill="#999999" d="M380 277 Q391 273 402 278 L410 284 L401 280 L389 278 L383 282Z"/>
+<path id="back-hair" data-x=".012" data-d=".100" data-r="201" data-m="18" fill="#0b5257" d="M178 51 Q201 22 239 32 Q267 38 272 72 L263 114 Q258 146 276 167 Q254 166 245 155 L248 174 Q227 170 220 153 L222 169 Q201 164 187 145 Q163 122 163 90Z"/>
+<path id="face-profile" data-x=".096" data-d=".138" data-r="200" data-m="15" fill="#e1e1e1" d="M206 56 Q236 43 257 58 Q271 73 273 94 L271 107 Q276 118 284 124 Q285 128 279 130 L273 131 L274 137 L272 140 L274 144 L271 148 Q271 156 265 160 Q254 163 236 155 Q215 149 203 136 L190 111 Q183 77 206 56Z"/>
+<path id="jaw-tone" data-x=".098" data-d=".001" data-r="200" data-m="16" fill="#969696" d="M203 107 Q211 133 232 146 Q248 155 264 156 L266 158 Q252 165 232 155 Q216 149 203 136Z"/>
+<path id="eye-line" data-x=".101" data-d=".0015" data-r="200" data-m="17" fill="#161616" d="M247 101 Q255 107 268 106 Q263 111 255 110 Q251 109 247 105Z"/>
+<path id="brow" data-x=".102" data-d=".001" data-r="200" data-m="13" fill="#464646" d="M247 94 Q258 89 266 95 L266 97 Q257 94 247 97Z"/>
+<path id="mouth" data-x=".101" data-d=".001" data-r="200" data-m="13" fill="#454545" d="M264 139 L273 137 L273 140 L268 141Z"/>
+<path id="bob-underprint" data-x=".105" data-d=".155" data-r="201" data-m="18" fill="#0c5055" d="M165 131 Q141 115 146 81 Q142 46 170 26 Q192 8 223 14 Q253 17 268 40 Q281 56 279 80 Q275 88 265 100 L260 91 Q250 110 229 117 Q224 145 240 158 Q220 158 210 143 Q202 163 210 173 Q189 167 179 143 L183 164 Q164 152 165 131Z"/>
+<path id="bob-ink" data-x=".110" data-d=".008" data-r="201" data-m="19" fill="#149e9e" d="M168 134 Q150 117 151 95 Q143 63 162 41 Q178 18 208 16 Q241 12 262 37 Q276 52 276 74 Q272 82 265 91 L264 73 Q255 96 235 108 L238 93 Q229 111 217 116 Q209 142 223 156 Q204 151 199 132 Q187 147 195 157 Q177 149 170 128 L173 145Z"/>
+<path id="bob-side" data-x=".114" data-d=".002" data-r="201" data-m="18" fill="#0c5559" d="M152 83 Q160 112 177 119 Q193 121 208 102 Q196 124 187 128 Q187 141 192 151 Q175 145 170 126 L172 141 Q156 125 152 108Z"/>
+<path id="fringe-light" data-x=".116" data-d=".002" data-r="201" data-m="20" fill="#63cfca" d="M155 70 Q172 27 209 23 Q228 21 243 29 Q226 26 212 29 Q183 35 155 70Z"/>
+<path id="fringe-plane" data-x=".117" data-d=".001" data-r="201" data-m="20" fill="#63cfca" d="M250 37 Q268 50 270 65 Q269 73 265 80 Q267 56 250 37Z"/>
+<path id="strand-one" data-x=".118" data-d=".001" data-r="201" data-m="18" fill="#0c5559" d="M161 106 Q163 78 180 62 Q167 83 165 105 Q164 122 170 133 Q161 122 161 106Z"/>
+<path id="strand-two" data-x=".119" data-d=".001" data-r="201" data-m="18" fill="#0c5559" d="M203 117 Q220 111 238 74 Q228 105 211 116 Q203 127 204 136Z"/>
+<path id="barrette" data-x=".120" data-d=".0015" data-r="201" data-m="14" fill="#dedede" d="M173 80 L193 65 L195 68 L174 84Z"/>
+</g></svg>

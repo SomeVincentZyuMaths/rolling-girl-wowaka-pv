@@ -1,0 +1,122 @@
+// Analytic set: a square ring between an outer shell and a solid inner block.
+// Logical canvas coordinates are 1280 x 720; world units are metres.
+uniform shader walls;
+uniform shader quiet;
+uniform shader service;
+uniform shader paving;
+uniform shader lid;
+uniform shader badLid;
+uniform float2 eye;
+uniform float2 heading;
+uniform float4 view;       // optical centre, focal length, small roll in radians
+uniform float4 exposure;   // camera height, light level, fog, pressure
+
+const float OUTER = 13.80;
+const float INNER = 8.65;
+const float ROOF = 3.45;
+const float BAY = 7.80;
+
+float safe(float x) { return abs(x)<.00003 ? (x<0. ? -.00003 : .00003) : x; }
+
+// A projecting transverse downstand can obscure the next lamp. The entrance
+// face and the bottom face are real intersections, not dark stripes on a ceiling.
+float2 beam(float2 e,float2 d,float eh,float up,float maxT) {
+    if (up<.0001) return float2(10000.,0.);
+    float t0=(3.065-eh)/up, t1=min(maxT,(ROOF-eh)/up);
+    if (t0<0. || t0>t1) return float2(10000.,0.);
+    float coord=e.x+t0*d.x;
+    float ph=fract((coord+2.95)/BAY)*BAY;
+    float dt=ph<.265 ? 0. : (d.x>0. ? BAY-ph : .265-ph)/safe(d.x);
+    float t=t0+dt;
+    float2 h=e+d*t;
+    if (t>t1 || dt<0. || abs(h.y)<INNER || abs(h.y)>OUTER ||
+        abs(h.x)>abs(h.y)) return float2(10000.,0.);
+    return float2(t,dt<.00001?1.:2.);
+}
+
+half4 main(float2 pixel) {
+    float2 q=(pixel-view.xy)/view.z;
+    float sx=q.x+q.y*view.w, sy=-q.y+q.x*view.w;
+    float2 dir=heading+float2(-heading.y,heading.x)*sx;
+    float2 inv=float2(1./safe(dir.x),1./safe(dir.y));
+    float2 outerT=(float2(dir.x>0.?OUTER:-OUTER,dir.y>0.?OUTER:-OUTER)-eye)*inv;
+    float wallT=min(outerT.x,outerT.y);
+    bool fixedX=outerT.x<outerT.y;
+    bool inside=false;
+    float2 ia=(-INNER-eye)*inv, ib=(INNER-eye)*inv;
+    float2 lo=min(ia,ib), hi=max(ia,ib);
+    float first=max(lo.x,lo.y);
+    if(first>.0001 && first<min(hi.x,hi.y) && first<wallT) {
+        wallT=first; fixedX=lo.x>lo.y; inside=true;
+    }
+    bool sky=sy>0.;
+    float slabT=(sky?ROOF-exposure.x:-exposure.x)/safe(sy);
+    bool isWall=wallT<=slabT || slabT<=0.;
+    float t=isWall?wallT:slabT;
+    float2 bx=beam(eye,dir,exposure.x,sy,t), bz=beam(eye.yx,dir.yx,exposure.x,sy,t);
+    float2 rib=bx.x<bz.x?bx:bz;
+    bool trim=rib.x<t;
+    if(trim) t=rib.x;
+    float2 hit=eye+dir*t;
+    float high=clamp((exposure.x+sy*t)/ROOF,0.,1.);
+    bool side=abs(hit.x)>abs(hit.y);
+    float lengthwise=side?sign(hit.x)*hit.y:-sign(hit.y)*hit.x;
+    float across=clamp((max(abs(hit.x),abs(hit.y))-INNER)/(OUTER-INNER),0.,1.);
+    float u=fract(lengthwise/BAY+.5);
+    float lamp=.5+.5*cos(6.283185*(u-.495));
+    float pool=lamp*lamp;
+    float bayID=floor(lengthwise/BAY+.5);
+    float broken=1.-step(.1,abs(bayID+1.));
+    float ribPos=abs(fract(((side?hit.y:hit.x)+2.95)/BAY)-.025);
+    float shadow=1.-smoothstep(.012,.10,min(ribPos,1.-ribPos));
+    float lum=0.;
+    if(trim) {
+        float edge=clamp((high-.887)*11.,0.,1.);
+        lum=(rib.y==1.?.34:.43)+.11*edge+.05*across;
+        float bolts=abs(fract(across*6.)-.50);
+        if(rib.y>1.5) lum-=.11*(1.-smoothstep(.014,.040,bolts))*
+                                  (1.-smoothstep(.026,.042,abs(edge-.44)));
+    } else if(isWall) {
+        float along=fixedX?sign(hit.x)*hit.y:-sign(hit.y)*hit.x;
+        if(inside) along=-along;
+        float2 tex=float2((along/BAY+.5)*1152.,(1.-high)*512.);
+        float cell=floor(along/BAY+.5);
+        float mat;
+        if(!inside && abs(cell+1.)<.1) mat=walls.eval(tex).r;
+        else if ((inside && abs(cell-1.)<.1) || (!inside && abs(cell)<.1)) mat=service.eval(tex).r;
+        else mat=quiet.eval(tex).r;
+        float arch=1.-smoothstep(.04,.78,abs(high-.63));
+        float light=.66+.30*pool+.092*(high*(2.-high));
+        light+=.095*arch*pool;
+        light-=.085*shadow*smoothstep(.24,.87,high);
+        light-=.054*(1.-pool)*exposure.w;
+        light*=fixedX?.97:1.01;
+        light*=inside?.96:1.;
+        light*=.83+.17*smoothstep(0.,.15,high);
+        light*=.89+.11*smoothstep(0.,.09,1.-high);
+        lum=mat*light+.028;
+    } else if(sky) {
+        float2 luv=float2((lengthwise/BAY+.5)*1152.,across*512.);
+        float mat=broken>.5?badLid.eval(luv).r:lid.eval(luv).r;
+        float emission=smoothstep(.83,.93,mat);
+        float crossGlow=1.-smoothstep(.015,.26,abs(across-.47));
+        lum=mat*(.58+.14*pool)+.044+.145*pool*crossGlow;
+        lum=mix(lum,.99,emission*exposure.y);
+    } else {
+        float mat=paving.eval(float2((lengthwise/BAY+.5)*1152.,across*512.)).r;
+        float wallShade=smoothstep(0.,.145,min(across,1.-across));
+        float ribbon=1.-smoothstep(.015,.30,abs(across-.49));
+        float longPool=smoothstep(.27,.98,lamp);
+        lum=mat*(.59+.20*wallShade+.20*pool)+.023;
+        lum+=ribbon*(.044+.21*longPool)*exposure.y;
+        lum-=.048*shadow*(.55+.45*wallShade);
+    }
+    // Printed silver lifts the distant air while preserving near black lettering.
+    float air=smoothstep(4.,26.,t)*exposure.z;
+    lum=mix(lum,.78,air);
+    lum=(lum-.51)*(1.02+.10*exposure.w)+.51;
+    float vign=min(1.,q.x*q.x*.58+q.y*q.y*.31);
+    lum=clamp(lum-vign*.075,0.,1.);
+    half3 ink=half3(.020,.035,.039), paper=half3(.952,.952,.947);
+    return half4(mix(ink,paper,half(lum)),1.);
+}

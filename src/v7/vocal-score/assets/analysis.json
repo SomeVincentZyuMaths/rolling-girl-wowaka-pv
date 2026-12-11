@@ -1,0 +1,31 @@
+{
+  "source_sha256": "465b32ded6862cbeb827b33666d684fe3c16916c17cb302c90220a05098de737",
+  "samples": 8373120,
+  "samplerate": 44100,
+  "stems": [
+    "drums",
+    "bass",
+    "other",
+    "vocals"
+  ],
+  "model": "htdemucs",
+  "feature_hz": 100,
+  "meter_hz": 120,
+  "meter_dbfs": [
+    -65,
+    -10
+  ],
+  "vocal_method": "Basic Pitch predominant-note path plus Praat sub-semitone detail on separated vocals; RMS and sung-lyric gates. MIDI float; zero = rest.",
+  "drums_method": "Positive spectral flux on separated drums: 34–145, 180–3400, 6000–10500 Hz. Families are estimates.",
+  "voiced_seconds": 121.82,
+  "vocal_midi_1_99": [
+    61.15,
+    81.31
+  ],
+  "detected_hits": {
+    "low_drum": 1196,
+    "snare_band": 891,
+    "hat_cymbal": 655
+  },
+  "arrangement": "Low register and residual accompaniment envelopes are measured from the bass and other stems."
+}
