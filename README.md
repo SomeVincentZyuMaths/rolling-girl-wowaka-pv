@@ -1,5 +1,14 @@
 # ローリンガール / 翻滚少女
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](src/v7/v7.8/render.py)
+[![ModernGL + GLSL](https://img.shields.io/badge/ModernGL%20%2B%20GLSL-405E6B?style=flat&logo=opengl&logoColor=white)](src/v7/v7.8/film78.py)
+[![NumPy](https://img.shields.io/badge/NumPy-244B66?style=flat&logo=numpy&logoColor=white)](src/v7/vocal-score/prepare_tracks.py)
+[![MIDI](https://img.shields.io/badge/MIDI-49595C?style=flat&logo=midi&logoColor=white)](src/v7/v7.2/import_midi.py)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-276442?style=flat&logo=ffmpeg&logoColor=white)](src/v6/v6.1/render.py)
+[![Node.js](https://img.shields.io/badge/Node.js-376741?style=flat&logo=nodedotjs&logoColor=white)](scripts/netease_fetch.cjs)
+
+**这支 PV 是怎么做的？** Python 编排时间轴，NumPy 处理音频数据；MIDI 扒谱驱动七行总谱和琴键，ModernGL 与 GLSL 把回廊、音条和节拍器逐帧画出来。Pillow 排版歌词与片头片尾，FFmpeg 将画面和原音合成 1080p60 成片。Node.js 脚本负责获取音源与歌词。点击徽章可查看对应源码。
+
 ## B 站投稿简介（可直接复制）
 
 ```text
