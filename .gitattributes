@@ -4,7 +4,14 @@
 *.yml text eol=lf
 *.toml text eol=lf
 *.cjs text eol=lf
-*.md text eol=lf
+# Count Markdown everywhere, including README files marked as documentation by default.
+*.[mM][dD] text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
+*.markdown text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
+*.mdown text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
+*.mdwn text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
+*.mkd text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
+*.mkdn text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
+*.mkdown text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
 *.lrc text eol=lf
 *.mp3 binary
 *.mp4 binary
