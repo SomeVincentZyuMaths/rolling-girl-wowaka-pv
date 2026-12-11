@@ -81,6 +81,15 @@ wowaka feat. 初音ミク · 非官方粉丝二创歌词 PV。V7.8 用纸白和�
 
 复现这些图：按下节准备好运行包、原音和歌词后，在仓库根目录执行 `uv run --no-project --python 3.13 scripts/render_detail_previews.py`。[独立脚本](scripts/render_detail_previews.py) 直接调用场景渲染器，以 2560 × 1440 绘制指定时刻，再将对应板块写入 [docs/preview](docs/preview/)，无需成片 MP4。
 
+## B 站双语字幕
+
+纸白版和墨黑版共用时间轴。下载所需的 SRT 原文件，在投稿字幕管理中分别导入：
+
+- [中文 + 英文](subtitles/v7.8/rolling-girl-v7.8.zh-en.srt)：上行中文，下行英文。
+- [日文 + 罗马音](subtitles/v7.8/rolling-girl-v7.8.ja-romaji.srt)：上行原词，下行跟唱读音。
+
+两轨按演唱分句同步，间奏和片尾留白。已有本项目的日文、罗马音和中文 LRC 时，从根目录运行 `uv run --no-project scripts/export_bilibili_srt.py` 即可重新生成，不需要渲染视频。
+
 ## 本地重现 V7.8
 
 需要 Node.js、uv、FFmpeg/ffprobe 和支持 OpenGL 3.3 的桌面环境。从项目根目录运行。先从 Release 下载 `render-runtime-v7.8.zip` 并解压到根目录，保留包内的 `src/` 路径。包中是字体及其 OFL 许可、分析数据和片头片尾字版，没有原音或参考视频。

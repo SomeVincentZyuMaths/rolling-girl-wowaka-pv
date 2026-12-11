@@ -13,6 +13,7 @@
 *.mkdn text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
 *.mkdown text eol=lf linguist-detectable -linguist-documentation linguist-language=Markdown
 *.lrc text eol=lf
+*.[sS][rR][tT] text eol=lf linguist-language=SubRip-Text linguist-detectable -linguist-documentation -linguist-vendored -linguist-generated
 *.mp3 binary
 *.mp4 binary
 *.ttf binary
