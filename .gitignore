@@ -19,6 +19,7 @@
 *.mid
 *.midi
 *.png
+!/docs/images/bilibili-v7.8.png
 *.jpg
 *.jpeg
 *.ttf
